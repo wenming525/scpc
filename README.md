@@ -1,4 +1,4 @@
-# 天泰商城 PC 管理端 · 项目索引
+# 商城 PC 管理端 · 项目索引
 
 > 技术栈：Vue 3 + TypeScript + Vite + Pinia + Element Plus + Vue Router（Hash）  
 > 源码根目录：`src/`（本索引不含 `mock`）
